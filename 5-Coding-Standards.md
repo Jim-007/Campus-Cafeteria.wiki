@@ -79,4 +79,3 @@ flake8 --max-line-length=110 --exclude=migrations,.venv .
 black --line-length 110 --check .
 ```
 
-**[INSERT: screenshot of your flake8 run.]**
