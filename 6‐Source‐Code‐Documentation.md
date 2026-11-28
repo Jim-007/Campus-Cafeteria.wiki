@@ -1,0 +1,1 @@
+Section 6 with the Sphinx screenshots
