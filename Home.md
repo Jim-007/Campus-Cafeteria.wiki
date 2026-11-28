@@ -2,8 +2,8 @@
 
 CSE 451 Software Engineering project report. Students, cafeteria staff and the cafeteria owner use one web system to order food ahead, pick a pickup slot, pay, track the order, manage the menu and read sales reports.
 
-## Team
-
+## Section 1
+## Team 10
 | Member | Student ID | Requirements owned |
 | --- | --- | --- |
 | Musficur Rahman Jim | 2110508 | FR1, FR2, FR6 (accounts, order history) |
